@@ -1,0 +1,528 @@
+{
+  "title": "Winning the Adult RSV Season",
+  "subtitle": "Where Northwind Vaccines should invest in channels next year  ·  Illustrative example built on synthetic data",
+  "governing_thought": "Northwind should expand its pharmacy network in pharmacist-authority states and scale clinician reminders, because pharmacies now carry most doses and missing advice is the top barrier",
+  "exec_summary": [
+    "Pharmacies have become Northwind's main RSV channel, delivering 58% of Q4 2025 doses",
+    "Demand is not the constraint: 24% of unvaccinated older adults intend to vaccinate, but 42% lack a clinician recommendation",
+    "Northwind's pharmacy network is 42% the size of Competitor A's; expanding it alongside clinician reminders addresses both access and advice"
+  ],
+  "slides": [
+    {
+      "id": "P1",
+      "section": 1,
+      "kind": "bar_chart",
+      "title": "Pharmacies now deliver most of Northwind's RSV doses, 58% in Q4 2025 against 39% in Q1, so channel plans must start there",
+      "title_fact_ids": [
+        "F11",
+        "F12"
+      ],
+      "chart": {
+        "categories": [
+          "Q1 2025",
+          "Q2 2025",
+          "Q3 2025",
+          "Q4 2025"
+        ],
+        "series": [
+          {
+            "name": "Retail pharmacy",
+            "fact_ids": [
+              "F1",
+              "F2",
+              "F3",
+              "F4"
+            ]
+          },
+          {
+            "name": "Physician office",
+            "fact_ids": [
+              "F5",
+              "F6",
+              "F7",
+              "F8"
+            ]
+          }
+        ]
+      },
+      "bullets": [
+        {
+          "text": "**Pharmacy took the lead in Q3:** 410 thousand doses against 300 thousand in physician offices",
+          "fact_ids": [
+            "F3",
+            "F7"
+          ]
+        },
+        {
+          "text": "**The peak season ran through pharmacies:** they delivered 58% of all Q4 doses",
+          "fact_ids": [
+            "F11"
+          ]
+        },
+        {
+          "text": "**Physician offices grew far less:** their volume rose modestly across the year while pharmacy volume surged",
+          "fact_ids": []
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "section": 2,
+      "kind": "kpi",
+      "title": "Demand is still there: 24% of unvaccinated older adults intend to vaccinate, and pharmacies are their first-choice setting",
+      "title_fact_ids": [
+        "F14"
+      ],
+      "kpis": [
+        {
+          "fact_id": "F13",
+          "caption": "of adults 60+ vaccinated against RSV by March 2026"
+        },
+        {
+          "fact_id": "F14",
+          "caption": "of unvaccinated adults 60+ intend to vaccinate within 12 months"
+        },
+        {
+          "fact_id": "F15",
+          "caption": "of adults 60+ would choose a retail pharmacy"
+        }
+      ],
+      "bullets": [
+        {
+          "text": "**Pharmacy is the preferred setting:** 46% choose a retail pharmacy against 38% a physician office",
+          "fact_ids": [
+            "F15",
+            "F16"
+          ]
+        },
+        {
+          "text": "**Most older adults are still unprotected:** the headroom is in conversion, not awareness alone",
+          "fact_ids": []
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "section": 2,
+      "kind": "bar_chart",
+      "title": "Missing clinician advice blocks more adults than access does, so a bigger pharmacy network alone will not close the gap",
+      "chart": {
+        "categories": [
+          "No clinician recommendation",
+          "Cost concerns",
+          "Inconvenient access"
+        ],
+        "series": [
+          {
+            "name": "Unvaccinated respondents citing barrier",
+            "fact_ids": [
+              "F17",
+              "F18",
+              "F19"
+            ]
+          }
+        ],
+        "highlight": "No clinician recommendation"
+      },
+      "bullets": [
+        {
+          "text": "**Advice is the biggest lever:** 42% lack a recommendation, more than twice the share citing access",
+          "fact_ids": [
+            "F17"
+          ]
+        },
+        {
+          "text": "**Access still matters:** 19% name inconvenient access, the barrier pharmacies remove",
+          "fact_ids": [
+            "F19"
+          ]
+        },
+        {
+          "text": "**Cost sits between them:** worth tracking as coverage rules change",
+          "fact_ids": []
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "section": 3,
+      "kind": "bar_chart",
+      "title": "Northwind's pharmacy network is 42% the size of Competitor A's, leaving the fastest-growing channel under-covered",
+      "title_fact_ids": [
+        "F22"
+      ],
+      "chart": {
+        "categories": [
+          "Competitor A",
+          "Northwind"
+        ],
+        "series": [
+          {
+            "name": "Contracted retail pharmacy locations",
+            "fact_ids": [
+              "F20",
+              "F21"
+            ]
+          }
+        ],
+        "highlight": "Northwind"
+      },
+      "bullets": [
+        {
+          "text": "**A clear gap to close:** Competitor A reaches more than twice as many pharmacies",
+          "fact_ids": []
+        },
+        {
+          "text": "**Authority sets where to expand:** pharmacists can vaccinate without a prescription in 34 states",
+          "fact_ids": [
+            "F23"
+          ]
+        },
+        {
+          "text": "**Target those states first:** that is where added locations have produced doses",
+          "fact_ids": []
+        }
+      ]
+    },
+    {
+      "id": "P5",
+      "section": 3,
+      "kind": "bullets",
+      "title": "Closing half the pharmacy gap could add about 100,000 doses a quarter, while clinician reminders tackle the barrier pharmacies cannot",
+      "title_fact_ids": [
+        "F26"
+      ],
+      "bullets": [
+        {
+          "text": "**Expand pharmacy contracts:** add 2,850 locations in states with pharmacist authority, half the gap to Competitor A",
+          "fact_ids": [
+            "F25"
+          ]
+        },
+        {
+          "text": "**Expected volume:** about 100,000 extra doses a quarter, at Northwind's internal estimate of 35,000 doses per thousand locations",
+          "fact_ids": [
+            "F26",
+            "F24"
+          ]
+        },
+        {
+          "text": "**Scale clinician reminders:** pilot practices vaccinated 1.6 times as many eligible patients as matched practices",
+          "fact_ids": [
+            "F27"
+          ]
+        },
+        {
+          "text": "**Watch the estimate:** it assumes new locations perform like the existing network in authority states",
+          "fact_ids": []
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "label": "Northwind pharmacy doses, Q1 2025",
+      "value": 180,
+      "display": "180",
+      "unit": "thousand doses",
+      "source_id": "S2",
+      "quote": "2025-Q1,180,240,40",
+      "formula": null
+    },
+    {
+      "id": "F2",
+      "label": "Northwind pharmacy doses, Q2 2025",
+      "value": 150,
+      "display": "150",
+      "unit": "thousand doses",
+      "source_id": "S2",
+      "quote": "2025-Q2,150,190,30",
+      "formula": null
+    },
+    {
+      "id": "F3",
+      "label": "Northwind pharmacy doses, Q3 2025",
+      "value": 410,
+      "display": "410",
+      "unit": "thousand doses",
+      "source_id": "S2",
+      "quote": "2025-Q3,410,300,50",
+      "formula": null
+    },
+    {
+      "id": "F4",
+      "label": "Northwind pharmacy doses, Q4 2025",
+      "value": 520,
+      "display": "520",
+      "unit": "thousand doses",
+      "source_id": "S2",
+      "quote": "2025-Q4,520,310,60",
+      "formula": null
+    },
+    {
+      "id": "F5",
+      "label": "Northwind physician-office doses, Q1 2025",
+      "value": 240,
+      "display": "240",
+      "unit": "thousand doses",
+      "source_id": "S2",
+      "quote": "2025-Q1,180,240,40",
+      "formula": null
+    },
+    {
+      "id": "F6",
+      "label": "Northwind physician-office doses, Q2 2025",
+      "value": 190,
+      "display": "190",
+      "unit": "thousand doses",
+      "source_id": "S2",
+      "quote": "2025-Q2,150,190,30",
+      "formula": null
+    },
+    {
+      "id": "F7",
+      "label": "Northwind physician-office doses, Q3 2025",
+      "value": 300,
+      "display": "300",
+      "unit": "thousand doses",
+      "source_id": "S2",
+      "quote": "2025-Q3,410,300,50",
+      "formula": null
+    },
+    {
+      "id": "F8",
+      "label": "Northwind physician-office doses, Q4 2025",
+      "value": 310,
+      "display": "310",
+      "unit": "thousand doses",
+      "source_id": "S2",
+      "quote": "2025-Q4,520,310,60",
+      "formula": null
+    },
+    {
+      "id": "F9",
+      "label": "Northwind other-setting doses, Q4 2025",
+      "value": 60,
+      "display": "60",
+      "unit": "thousand doses",
+      "source_id": "S2",
+      "quote": "2025-Q4,520,310,60",
+      "formula": null
+    },
+    {
+      "id": "F10",
+      "label": "Northwind other-setting doses, Q1 2025",
+      "value": 40,
+      "display": "40",
+      "unit": "thousand doses",
+      "source_id": "S2",
+      "quote": "2025-Q1,180,240,40",
+      "formula": null
+    },
+    {
+      "id": "F11",
+      "label": "Pharmacy share of Northwind doses, Q4 2025",
+      "value": 58.427,
+      "display": "58%",
+      "unit": "%",
+      "source_id": null,
+      "quote": null,
+      "formula": "F4 / (F4 + F8 + F9) * 100"
+    },
+    {
+      "id": "F12",
+      "label": "Pharmacy share of Northwind doses, Q1 2025",
+      "value": 39.13,
+      "display": "39%",
+      "unit": "%",
+      "source_id": null,
+      "quote": null,
+      "formula": "F1 / (F1 + F5 + F10) * 100"
+    },
+    {
+      "id": "F13",
+      "label": "Adults 60+ who received an RSV vaccine by March 2026",
+      "value": 31,
+      "display": "31%",
+      "unit": "%",
+      "source_id": "S1",
+      "quote": "Among adults aged 60+ in the survey markets, 31% reported receiving an RSV vaccine by March 2026.",
+      "formula": null
+    },
+    {
+      "id": "F14",
+      "label": "Unvaccinated adults 60+ intending to vaccinate within 12 months",
+      "value": 24,
+      "display": "24%",
+      "unit": "%",
+      "source_id": "S1",
+      "quote": "A further 24% of unvaccinated adults aged 60+ said they intend to get vaccinated within 12 months.",
+      "formula": null
+    },
+    {
+      "id": "F15",
+      "label": "Adults 60+ preferring a retail pharmacy for vaccination",
+      "value": 46,
+      "display": "46%",
+      "unit": "%",
+      "source_id": "S1",
+      "quote": "46% chose a retail pharmacy",
+      "formula": null
+    },
+    {
+      "id": "F16",
+      "label": "Adults 60+ preferring a physician office for vaccination",
+      "value": 38,
+      "display": "38%",
+      "unit": "%",
+      "source_id": "S1",
+      "quote": "38% a physician office",
+      "formula": null
+    },
+    {
+      "id": "F17",
+      "label": "Unvaccinated respondents citing no clinician recommendation",
+      "value": 42,
+      "display": "42%",
+      "unit": "%",
+      "source_id": "S1",
+      "quote": "not having a recommendation from a clinician (42% of unvaccinated respondents)",
+      "formula": null
+    },
+    {
+      "id": "F18",
+      "label": "Unvaccinated respondents citing cost concerns",
+      "value": 27,
+      "display": "27%",
+      "unit": "%",
+      "source_id": "S1",
+      "quote": "cost concerns (27%)",
+      "formula": null
+    },
+    {
+      "id": "F19",
+      "label": "Unvaccinated respondents citing inconvenient access",
+      "value": 19,
+      "display": "19%",
+      "unit": "%",
+      "source_id": "S1",
+      "quote": "inconvenient access (19%)",
+      "formula": null
+    },
+    {
+      "id": "F20",
+      "label": "Competitor A contracted retail pharmacy locations",
+      "value": 9800,
+      "display": "9,800",
+      "unit": "locations",
+      "source_id": "S3",
+      "quote": "Competitor A's pharmacy partnership program covers about 9,800 retail locations",
+      "formula": null
+    },
+    {
+      "id": "F21",
+      "label": "Northwind contracted retail pharmacy locations",
+      "value": 4100,
+      "display": "4,100",
+      "unit": "locations",
+      "source_id": "S3",
+      "quote": "Northwind's covers 4,100.",
+      "formula": null
+    },
+    {
+      "id": "F22",
+      "label": "Northwind network as a share of Competitor A's",
+      "value": 41.837,
+      "display": "42%",
+      "unit": "%",
+      "source_id": null,
+      "quote": null,
+      "formula": "F21 / F20 * 100"
+    },
+    {
+      "id": "F23",
+      "label": "States where pharmacists can give adult RSV vaccines without a prescription, 2025-26 season",
+      "value": 34,
+      "display": "34",
+      "unit": "states",
+      "source_id": "S3",
+      "quote": "pharmacists could administer adult RSV vaccines without a prescription in 34 of the 50 states",
+      "formula": null
+    },
+    {
+      "id": "F24",
+      "label": "Extra doses per quarter per 1,000 added pharmacy locations (Northwind internal estimate)",
+      "value": 35000,
+      "display": "35,000",
+      "unit": "doses per quarter",
+      "source_id": "S3",
+      "quote": "each additional 1,000 contracted pharmacy locations added roughly 35,000 doses per quarter",
+      "formula": null
+    },
+    {
+      "id": "F25",
+      "label": "Locations needed to close half the gap to Competitor A",
+      "value": 2850,
+      "display": "2,850",
+      "unit": "locations",
+      "source_id": null,
+      "quote": null,
+      "formula": "(F20 - F21) / 2"
+    },
+    {
+      "id": "F26",
+      "label": "Estimated extra doses per quarter from closing half the gap",
+      "value": 99750,
+      "display": "about 100,000",
+      "unit": "doses per quarter",
+      "source_id": null,
+      "quote": null,
+      "formula": "F25 * F24 / 1000"
+    },
+    {
+      "id": "F27",
+      "label": "Vaccination multiple in reminder-pilot practices vs matched practices",
+      "value": 1.6,
+      "display": "1.6x",
+      "unit": "times",
+      "source_id": "S3",
+      "quote": "vaccinated 1.6 times as many eligible patients as matched non-enrolled practices",
+      "formula": null
+    }
+  ],
+  "next_steps": [
+    {
+      "action": "Shortlist pharmacy chains in the 34 authority states and open contract talks",
+      "owner": "Head of Trade",
+      "timing": "Q1 2027"
+    },
+    {
+      "action": "Extend the clinician reminder pilot to the highest-volume practices",
+      "owner": "Medical Affairs",
+      "timing": "Q1 2027"
+    },
+    {
+      "action": "Track pharmacy share and new-location yield monthly against the 35,000 doses per thousand estimate",
+      "owner": "Commercial Analytics",
+      "timing": "Monthly"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Adult RSV Vaccine Patient Survey 2026",
+      "path": "sources/01_patient_survey.md"
+    },
+    {
+      "id": "S2",
+      "title": "Channel doses",
+      "path": "sources/02_channel_doses.csv"
+    },
+    {
+      "id": "S3",
+      "title": "Channel and Policy Notes",
+      "path": "sources/03_channel_and_policy_notes.md"
+    }
+  ]
+}
