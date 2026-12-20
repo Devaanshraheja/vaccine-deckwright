@@ -58,7 +58,7 @@ Years and population labels ("2025", "65+", "50–64") are exempt; every other n
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/vaccine-deckwright.git
+git clone https://github.com/Devaanshraheja/vaccine-deckwright.git
 cd vaccine-deckwright
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
